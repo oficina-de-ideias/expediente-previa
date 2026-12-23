@@ -1,8 +1,8 @@
 Expediente: avisos de código de terceiros no build
 ==================================================
 
-Os textos, as regras e os desenhos do jogo são próprios. O build leva código de um pacote de terceiros, sob a licença MIT, cujo aviso
-segue abaixo, como a licença pede. Nenhum recurso de terceiros é carregado da internet em execução.
+Os textos, as regras e os desenhos do jogo são próprios. O build leva código de pacotes de terceiros, sob a licença MIT, cujos avisos
+seguem abaixo, como a licença pede. Nenhum recurso de terceiros é carregado da internet em execução.
 
 Preact 10.29.8 (desenho das telas, dentro do JavaScript da página)
 Fonte: github.com/preactjs/preact (texto do arquivo LICENSE do pacote)
@@ -10,6 +10,55 @@ Fonte: github.com/preactjs/preact (texto do arquivo LICENSE do pacote)
 The MIT License (MIT)
 
 Copyright (c) 2015-present Jason Miller
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Workbox 7.4.1 (uso sem internet: sw.js, workbox-*.js e workbox-window no JavaScript da página)
+Fonte: github.com/GoogleChrome/workbox (texto do arquivo LICENSE do pacote)
+
+Copyright 2018 Google LLC
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+vite-plugin-pwa 2.0.0 (registro do service worker, dentro do JavaScript da página)
+Fonte: github.com/vite-pwa/vite-plugin-pwa (texto do arquivo LICENSE do pacote)
+
+MIT License
+
+Copyright (c) 2020-PRESENT Anthony Fu <https://github.com/antfu>
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
